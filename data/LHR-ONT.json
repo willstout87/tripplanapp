@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-10-27",
- "price": 962,
- "best_date": "2026-12-13",
+ "updated": "2026-11-21",
+ "price": 1024,
+ "best_date": "2027-01-17",
  "basis": "barometer",
- "carrier": "VY",
- "transfers": 3,
+ "carrier": "LH",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-10-06",
@@ -138,6 +138,12 @@
    "price": 962,
    "best_date": "2026-12-13",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-21",
+   "price": 1024,
+   "best_date": "2027-01-17",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -154,6 +160,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2026-12-15 to 2026-12-13",
    "delta": -64
+  },
+  {
+   "day": "2026-11-21",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 62
+  },
+  {
+   "day": "2026-11-21",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2026-12-13 to 2027-01-17",
+   "delta": 62
   }
  ],
  "schedule": null

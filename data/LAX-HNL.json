@@ -6,8 +6,8 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-11-20",
- "price": 374,
+ "updated": "2026-11-21",
+ "price": 366,
  "best_date": "2027-01-18",
  "basis": "barometer",
  "carrier": "AS",
@@ -489,6 +489,12 @@
   {
    "day": "2026-11-20",
    "price": 374,
+   "best_date": "2027-01-18",
+   "basis": "barometer"
+  },
+  {
+   "day": "2026-11-21",
+   "price": 366,
    "best_date": "2027-01-18",
    "basis": "barometer"
   }
