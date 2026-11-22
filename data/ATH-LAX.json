@@ -6,11 +6,11 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-21",
- "price": 1370,
+ "updated": "2026-11-22",
+ "price": 1524,
  "best_date": "2027-01-07",
  "basis": "barometer",
- "carrier": "A3",
+ "carrier": "LO",
  "transfers": 1,
  "history": [
   {
@@ -329,6 +329,12 @@
    "price": 1370,
    "best_date": "2027-01-07",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-22",
+   "price": 1524,
+   "best_date": "2027-01-07",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -506,6 +512,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-04 to 2027-01-07",
    "delta": -356
+  },
+  {
+   "day": "2026-11-22",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 154
   }
  ],
  "schedule": null

@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-21",
- "price": 832,
- "best_date": "2027-01-25",
+ "updated": "2026-11-22",
+ "price": 922,
+ "best_date": "2027-01-18",
  "basis": "barometer",
- "carrier": "SN",
- "transfers": 2,
+ "carrier": "AT",
+ "transfers": 1,
  "history": [
   {
    "day": "2026-09-02",
@@ -497,6 +497,12 @@
    "price": 832,
    "best_date": "2027-01-25",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-22",
+   "price": 922,
+   "best_date": "2027-01-18",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -730,6 +736,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-07-21 to 2027-01-25",
    "delta": -528
+  },
+  {
+   "day": "2026-11-22",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 90
+  },
+  {
+   "day": "2026-11-22",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-25 to 2027-01-18",
+   "delta": 90
   }
  ],
  "schedule": null

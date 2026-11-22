@@ -6,8 +6,8 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-21",
- "price": 970,
+ "updated": "2026-11-22",
+ "price": 1000,
  "best_date": "2027-01-18",
  "basis": "barometer",
  "carrier": "LH",
@@ -496,6 +496,12 @@
   {
    "day": "2026-11-21",
    "price": 970,
+   "best_date": "2027-01-18",
+   "basis": "barometer"
+  },
+  {
+   "day": "2026-11-22",
+   "price": 1000,
    "best_date": "2027-01-18",
    "basis": "barometer"
   }
