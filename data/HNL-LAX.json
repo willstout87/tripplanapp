@@ -6,7 +6,7 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-22",
+ "updated": "2026-11-24",
  "price": 468,
  "best_date": "2027-07-08",
  "basis": "window",
@@ -501,6 +501,12 @@
   },
   {
    "day": "2026-11-22",
+   "price": 468,
+   "best_date": "2027-07-08",
+   "basis": "window"
+  },
+  {
+   "day": "2026-11-24",
    "price": 468,
    "best_date": "2027-07-08",
    "basis": "window"

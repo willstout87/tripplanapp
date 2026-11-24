@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-22",
- "price": 730,
+ "updated": "2026-11-24",
+ "price": 700,
  "best_date": "2027-01-25",
  "basis": "barometer",
- "carrier": "EI",
- "transfers": 1,
+ "carrier": "U2",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-02",
@@ -496,6 +496,12 @@
   {
    "day": "2026-11-22",
    "price": 730,
+   "best_date": "2027-01-25",
+   "basis": "barometer"
+  },
+  {
+   "day": "2026-11-24",
+   "price": 700,
    "best_date": "2027-01-25",
    "basis": "barometer"
   }
