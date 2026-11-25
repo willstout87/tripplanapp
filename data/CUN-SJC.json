@@ -6,11 +6,11 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-09-30",
- "price": 526,
- "best_date": "2026-12-01",
+ "updated": "2026-11-25",
+ "price": 884,
+ "best_date": "2027-01-04",
  "basis": "barometer",
- "carrier": "VB",
+ "carrier": "F9",
  "transfers": 2,
  "history": [
   {
@@ -84,6 +84,12 @@
    "price": 526,
    "best_date": "2026-12-01",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-25",
+   "price": 884,
+   "best_date": "2027-01-04",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -100,6 +106,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-07-01 to 2026-12-01",
    "delta": -50
+  },
+  {
+   "day": "2026-11-25",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 358
+  },
+  {
+   "day": "2026-11-25",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2026-12-01 to 2027-01-04",
+   "delta": 358
   }
  ],
  "schedule": null

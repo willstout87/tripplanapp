@@ -1,0 +1,25 @@
+{
+ "origin": "ATH",
+ "dest": "SJC",
+ "pax": 2,
+ "note": "Athens home to SJC, return",
+ "window": [
+  "2027-07"
+ ],
+ "updated": "2026-11-25",
+ "price": 1744,
+ "best_date": "2027-01-06",
+ "basis": "barometer",
+ "carrier": "LO",
+ "transfers": 2,
+ "history": [
+  {
+   "day": "2026-11-25",
+   "price": 1744,
+   "best_date": "2027-01-06",
+   "basis": "barometer"
+  }
+ ],
+ "events": [],
+ "schedule": null
+}
