@@ -6,8 +6,8 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-11-25",
- "price": 416,
+ "updated": "2026-11-27",
+ "price": 450,
  "best_date": "2027-01-06",
  "basis": "barometer",
  "carrier": "AM",
@@ -360,6 +360,12 @@
    "price": 416,
    "best_date": "2027-01-06",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-27",
+   "price": 450,
+   "best_date": "2027-01-06",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -502,6 +508,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-07 to 2027-01-06",
    "delta": 64
+  },
+  {
+   "day": "2026-11-27",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 34
   }
  ],
  "schedule": null
