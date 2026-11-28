@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-27",
- "price": 1372,
- "best_date": "2027-01-09",
+ "updated": "2026-11-28",
+ "price": 782,
+ "best_date": "2027-01-12",
  "basis": "barometer",
- "carrier": "TP",
- "transfers": 1,
+ "carrier": "GQ",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-02",
@@ -353,6 +353,12 @@
    "price": 1372,
    "best_date": "2027-01-09",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-11-28",
+   "price": 782,
+   "best_date": "2027-01-12",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -551,6 +557,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-07 to 2027-01-09",
    "delta": -152
+  },
+  {
+   "day": "2026-11-28",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -590
+  },
+  {
+   "day": "2026-11-28",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-09 to 2027-01-12",
+   "delta": -590
   }
  ],
  "schedule": null
