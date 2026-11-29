@@ -1,0 +1,25 @@
+{
+ "origin": "HNL",
+ "dest": "OAK",
+ "pax": 2,
+ "note": "Honolulu home to OAK, return",
+ "window": [
+  "2027-07"
+ ],
+ "updated": "2026-11-29",
+ "price": 762,
+ "best_date": "2027-01-03",
+ "basis": "barometer",
+ "carrier": "WN",
+ "transfers": 1,
+ "history": [
+  {
+   "day": "2026-11-29",
+   "price": 762,
+   "best_date": "2027-01-03",
+   "basis": "barometer"
+  }
+ ],
+ "events": [],
+ "schedule": null
+}
