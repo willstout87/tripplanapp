@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-29",
- "price": 700,
- "best_date": "2027-01-25",
+ "updated": "2026-12-01",
+ "price": 668,
+ "best_date": "2027-01-11",
  "basis": "barometer",
- "carrier": "U2",
- "transfers": 2,
+ "carrier": "TP",
+ "transfers": 1,
  "history": [
   {
    "day": "2026-09-02",
@@ -528,6 +528,12 @@
    "price": 700,
    "best_date": "2027-01-25",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-01",
+   "price": 668,
+   "best_date": "2027-01-11",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -747,6 +753,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-14 to 2027-01-25",
    "delta": -40
+  },
+  {
+   "day": "2026-12-01",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-25 to 2027-01-11",
+   "delta": -32
   }
  ],
  "schedule": null
