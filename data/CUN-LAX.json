@@ -6,8 +6,8 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-01",
- "price": 370,
+ "updated": "2026-12-02",
+ "price": 354,
  "best_date": "2027-01-22",
  "basis": "barometer",
  "carrier": "Y4",
@@ -460,6 +460,12 @@
   {
    "day": "2026-12-01",
    "price": 370,
+   "best_date": "2027-01-22",
+   "basis": "barometer"
+  },
+  {
+   "day": "2026-12-02",
+   "price": 354,
    "best_date": "2027-01-22",
    "basis": "barometer"
   }
