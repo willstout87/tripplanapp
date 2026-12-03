@@ -6,9 +6,9 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-12-02",
- "price": 450,
- "best_date": "2027-01-06",
+ "updated": "2026-12-03",
+ "price": 402,
+ "best_date": "2027-02-07",
  "basis": "barometer",
  "carrier": "AM",
  "transfers": 1,
@@ -390,6 +390,12 @@
    "price": 450,
    "best_date": "2027-01-06",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-03",
+   "price": 402,
+   "best_date": "2027-02-07",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -539,6 +545,20 @@
    "title": "Sharp rise",
    "detail": "No schedule change recorded — demand or fare-bucket move",
    "delta": 34
+  },
+  {
+   "day": "2026-12-03",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -48
+  },
+  {
+   "day": "2026-12-03",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-06 to 2027-02-07",
+   "delta": -48
   }
  ],
  "schedule": null
