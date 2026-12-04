@@ -6,11 +6,11 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-12-02",
- "price": 660,
- "best_date": "2027-01-12",
+ "updated": "2026-12-04",
+ "price": 892,
+ "best_date": "2027-03-18",
  "basis": "barometer",
- "carrier": "TP",
+ "carrier": "AA",
  "transfers": 1,
  "history": [
   {
@@ -245,6 +245,12 @@
    "price": 660,
    "best_date": "2027-01-12",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-04",
+   "price": 892,
+   "best_date": "2027-03-18",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -324,6 +330,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-06-04 to 2027-01-12",
    "delta": -422
+  },
+  {
+   "day": "2026-12-04",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 232
+  },
+  {
+   "day": "2026-12-04",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-12 to 2027-03-18",
+   "delta": 232
   }
  ],
  "schedule": null
