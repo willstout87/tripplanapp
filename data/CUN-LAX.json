@@ -6,11 +6,11 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-08",
- "price": 396,
- "best_date": "2027-02-25",
+ "updated": "2026-12-09",
+ "price": 392,
+ "best_date": "2027-02-21",
  "basis": "barometer",
- "carrier": "Y4",
+ "carrier": "VB",
  "transfers": 1,
  "history": [
   {
@@ -486,6 +486,12 @@
    "price": 396,
    "best_date": "2027-02-25",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-09",
+   "price": 392,
+   "best_date": "2027-02-21",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -691,6 +697,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-22 to 2027-02-25",
    "delta": 42
+  },
+  {
+   "day": "2026-12-09",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-25 to 2027-02-21",
+   "delta": -4
   }
  ],
  "schedule": null
