@@ -6,12 +6,12 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-12-10",
- "price": 642,
- "best_date": "2027-02-19",
- "basis": "barometer",
- "carrier": "AT",
- "transfers": 1,
+ "updated": "2026-12-11",
+ "price": 1050,
+ "best_date": "2027-06-16",
+ "basis": "window",
+ "carrier": "AC",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-02",
@@ -588,6 +588,12 @@
    "price": 642,
    "best_date": "2027-02-19",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-11",
+   "price": 1050,
+   "best_date": "2027-06-16",
+   "basis": "window"
   }
  ],
  "events": [
@@ -800,6 +806,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-01 to 2027-02-19",
    "delta": -126
+  },
+  {
+   "day": "2026-12-11",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 408
+  },
+  {
+   "day": "2026-12-11",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-19 to 2027-06-16",
+   "delta": 408
   }
  ],
  "schedule": null
