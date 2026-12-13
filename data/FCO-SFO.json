@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-12",
- "price": 768,
- "best_date": "2027-02-02",
+ "updated": "2026-12-13",
+ "price": 836,
+ "best_date": "2027-03-16",
  "basis": "barometer",
- "carrier": "AY",
- "transfers": 2,
+ "carrier": "BA",
+ "transfers": 1,
  "history": [
   {
    "day": "2026-09-02",
@@ -498,6 +498,12 @@
    "price": 768,
    "best_date": "2027-02-02",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-13",
+   "price": 836,
+   "best_date": "2027-03-16",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -703,6 +709,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-30 to 2027-02-02",
    "delta": 118
+  },
+  {
+   "day": "2026-12-13",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 68
+  },
+  {
+   "day": "2026-12-13",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-02 to 2027-03-16",
+   "delta": 68
   }
  ],
  "schedule": null
