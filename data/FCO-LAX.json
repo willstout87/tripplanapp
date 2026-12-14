@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-13",
- "price": 732,
- "best_date": "2027-02-02",
+ "updated": "2026-12-14",
+ "price": 764,
+ "best_date": "2027-02-07",
  "basis": "barometer",
- "carrier": "IB",
- "transfers": 2,
+ "carrier": "EI",
+ "transfers": 1,
  "history": [
   {
    "day": "2026-09-02",
@@ -600,6 +600,12 @@
    "price": 732,
    "best_date": "2027-02-02",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-14",
+   "price": 764,
+   "best_date": "2027-02-07",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -861,6 +867,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-23 to 2027-02-02",
    "delta": 24
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-02 to 2027-02-07",
+   "delta": 32
   }
  ],
  "schedule": null
