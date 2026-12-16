@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-10-23",
- "price": 1248,
- "best_date": "2027-07-17",
- "basis": "window",
- "carrier": "AA",
- "transfers": 1,
+ "updated": "2026-12-16",
+ "price": 1320,
+ "best_date": "2027-02-02",
+ "basis": "barometer",
+ "carrier": "W4",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-10-17",
@@ -54,8 +54,22 @@
    "price": 1248,
    "best_date": "2027-07-17",
    "basis": "window"
+  },
+  {
+   "day": "2026-12-16",
+   "price": 1320,
+   "best_date": "2027-02-02",
+   "basis": "barometer"
   }
  ],
- "events": [],
+ "events": [
+  {
+   "day": "2026-12-16",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-07-17 to 2027-02-02",
+   "delta": 72
+  }
+ ],
  "schedule": null
 }
