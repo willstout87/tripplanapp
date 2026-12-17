@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-16",
- "price": 684,
- "best_date": "2027-02-07",
+ "updated": "2026-12-17",
+ "price": 722,
+ "best_date": "2027-02-06",
  "basis": "barometer",
- "carrier": "FR",
- "transfers": 3,
+ "carrier": "AY",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-02",
@@ -618,6 +618,12 @@
    "price": 684,
    "best_date": "2027-02-07",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-17",
+   "price": 722,
+   "best_date": "2027-02-06",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -893,6 +899,13 @@
    "title": "Sharp drop",
    "detail": "No schedule change recorded — demand or fare-bucket move",
    "delta": -80
+  },
+  {
+   "day": "2026-12-17",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-07 to 2027-02-06",
+   "delta": 38
   }
  ],
  "schedule": null
