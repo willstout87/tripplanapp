@@ -6,8 +6,8 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-09-26",
- "price": 546,
+ "updated": "2026-12-19",
+ "price": 600,
  "best_date": "2027-07-01",
  "basis": "window",
  "carrier": "AM",
@@ -54,8 +54,22 @@
    "price": 546,
    "best_date": "2027-07-01",
    "basis": "window"
+  },
+  {
+   "day": "2026-12-19",
+   "price": 600,
+   "best_date": "2027-07-01",
+   "basis": "window"
   }
  ],
- "events": [],
+ "events": [
+  {
+   "day": "2026-12-19",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 54
+  }
+ ],
  "schedule": null
 }
