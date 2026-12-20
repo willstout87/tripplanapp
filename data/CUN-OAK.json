@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-19",
- "price": 600,
+ "updated": "2026-12-20",
+ "price": 590,
  "best_date": "2027-07-01",
  "basis": "window",
  "carrier": "AM",
- "transfers": 1,
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-20",
@@ -58,6 +58,12 @@
   {
    "day": "2026-12-19",
    "price": 600,
+   "best_date": "2027-07-01",
+   "basis": "window"
+  },
+  {
+   "day": "2026-12-20",
+   "price": 590,
    "best_date": "2027-07-01",
    "basis": "window"
   }

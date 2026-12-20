@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-19",
- "price": 722,
- "best_date": "2027-02-06",
+ "updated": "2026-12-20",
+ "price": 754,
+ "best_date": "2027-02-07",
  "basis": "barometer",
- "carrier": "AY",
- "transfers": 2,
+ "carrier": "EI",
+ "transfers": 1,
  "history": [
   {
    "day": "2026-09-02",
@@ -636,16 +636,15 @@
    "price": 722,
    "best_date": "2027-02-06",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-20",
+   "price": 754,
+   "best_date": "2027-02-07",
+   "basis": "barometer"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-04",
-   "kind": "move",
-   "title": "Sharp rise",
-   "detail": "No schedule change recorded — demand or fare-bucket move",
-   "delta": 162
-  },
   {
    "day": "2026-09-04",
    "kind": "window",
@@ -918,6 +917,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-07 to 2027-02-06",
    "delta": 38
+  },
+  {
+   "day": "2026-12-20",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-06 to 2027-02-07",
+   "delta": 32
   }
  ],
  "schedule": null
