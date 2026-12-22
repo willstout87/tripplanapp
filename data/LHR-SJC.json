@@ -6,11 +6,11 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-11-22",
- "price": 972,
- "best_date": "2027-01-15",
+ "updated": "2026-12-22",
+ "price": 984,
+ "best_date": "2027-02-27",
  "basis": "barometer",
- "carrier": "AS",
+ "carrier": "TP",
  "transfers": 1,
  "history": [
   {
@@ -138,6 +138,12 @@
    "price": 972,
    "best_date": "2027-01-15",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-22",
+   "price": 984,
+   "best_date": "2027-02-27",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -168,6 +174,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2026-12-05 to 2027-01-15",
    "delta": -116
+  },
+  {
+   "day": "2026-12-22",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-01-15 to 2027-02-27",
+   "delta": 12
   }
  ],
  "schedule": null

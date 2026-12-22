@@ -6,9 +6,9 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-21",
- "price": 1020,
- "best_date": "2027-02-02",
+ "updated": "2026-12-22",
+ "price": 942,
+ "best_date": "2027-02-16",
  "basis": "barometer",
  "carrier": "LX",
  "transfers": 1,
@@ -653,23 +653,15 @@
    "price": 1020,
    "best_date": "2027-02-02",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-22",
+   "price": 942,
+   "best_date": "2027-02-16",
+   "basis": "barometer"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-19",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-11-03 to 2026-11-14",
-   "delta": -12
-  },
-  {
-   "day": "2026-09-26",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-11-14 to 2026-11-18",
-   "delta": -6
-  },
   {
    "day": "2026-10-01",
    "kind": "window",
@@ -935,6 +927,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-23 to 2027-02-02",
    "delta": 72
+  },
+  {
+   "day": "2026-12-22",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -78
+  },
+  {
+   "day": "2026-12-22",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-02 to 2027-02-16",
+   "delta": -78
   }
  ],
  "schedule": null
