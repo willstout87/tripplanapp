@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-19",
- "price": 1260,
- "best_date": "2027-07-20",
- "basis": "window",
- "carrier": "W4",
- "transfers": 3,
+ "updated": "2026-12-24",
+ "price": 868,
+ "best_date": "2027-02-18",
+ "basis": "barometer",
+ "carrier": "U2",
+ "transfers": 2,
  "history": [
   {
    "day": "2026-09-02",
@@ -419,6 +419,12 @@
    "price": 1260,
    "best_date": "2027-07-20",
    "basis": "window"
+  },
+  {
+   "day": "2026-12-24",
+   "price": 868,
+   "best_date": "2027-02-18",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -645,6 +651,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-01-12 to 2027-07-20",
    "delta": 478
+  },
+  {
+   "day": "2026-12-24",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -392
+  },
+  {
+   "day": "2026-12-24",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-07-20 to 2027-02-18",
+   "delta": -392
   }
  ],
  "schedule": null
