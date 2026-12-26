@@ -6,10 +6,10 @@
  "window": [
   "2027-06"
  ],
- "updated": "2026-12-25",
- "price": 540,
- "best_date": "2027-06-01",
- "basis": "window",
+ "updated": "2026-12-26",
+ "price": 382,
+ "best_date": "2027-02-09",
+ "basis": "barometer",
  "carrier": "AS",
  "transfers": 0,
  "history": [
@@ -678,23 +678,15 @@
    "price": 540,
    "best_date": "2027-06-01",
    "basis": "window"
+  },
+  {
+   "day": "2026-12-26",
+   "price": 382,
+   "best_date": "2027-02-09",
+   "basis": "barometer"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-19",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-11-09 to 2026-11-05",
-   "delta": 72
-  },
-  {
-   "day": "2026-09-20",
-   "kind": "move",
-   "title": "Sharp rise",
-   "detail": "No schedule change recorded — demand or fare-bucket move",
-   "delta": 250
-  },
   {
    "day": "2026-09-20",
    "kind": "window",
@@ -960,6 +952,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-01 to 2027-06-01",
    "delta": 148
+  },
+  {
+   "day": "2026-12-26",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -158
+  },
+  {
+   "day": "2026-12-26",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-06-01 to 2027-02-09",
+   "delta": -158
   }
  ],
  "schedule": null
